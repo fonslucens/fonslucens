@@ -1,6 +1,6 @@
 ## 👋 Hi, I'm Jihyun Kim
 
-Software Engineering Technology – Artificial Intelligence co-op student at Centennial College in Toronto.
+Software Engineering Technology – Artificial Intelligence student in Toronto.
 I work with **REST APIs, relational databases and web applications**, and I like making sure software behaves the way it should: testing it, checking the data and documenting the results.
 
 📫 **Open to co-op opportunities** · [LinkedIn](https://www.linkedin.com/in/jihyun-kim-34ba30346)
